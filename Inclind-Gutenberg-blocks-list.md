@@ -4,9 +4,9 @@ Admin view:
 Front End view:
 
 TO DO:
-* Change `blue` and `yellow` to `primary` and `secondary (Admin change)
+* Change `blue` and `yellow` to `primary` and `secondary` (Admin change)
 * Icon settings are not working (Admin change)
-* Remove or make optional arrow when transparent background is chosen (Admin change)
+* Remove or make optional arrow when the transparent background is chosen (Admin change)
 
 ## Call to Action
 Admin view:
