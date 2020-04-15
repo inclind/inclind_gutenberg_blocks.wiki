@@ -19,7 +19,7 @@ Admin view:
 
 Front End view:
 
-![]https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/call-to-action/docs/cta_frontend.png)
+![](https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/call-to-action/docs/cta_frontend.png)
 
 TO DO:
 * Fix layout (Front End change)
