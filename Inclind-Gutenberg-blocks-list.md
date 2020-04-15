@@ -45,6 +45,7 @@ https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/ca
 
 Front End view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/card/docs/card_frontend.png
+
 Instructions: It is possible to change card styles to **Card BG** or **Card Invert** (Additional classes added in front-end view). The button arrow icon is static.
 
 
@@ -60,6 +61,7 @@ https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/in
 
 Front End view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/infobox/docs/infobox_frontend.png
+
 Instructions: SVG icon is static.
 
 ## Infographic:
