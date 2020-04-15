@@ -1,6 +1,7 @@
 ## Button
 Admin view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/advanced-btn/docs/button_admin.png
+
 Front End view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/advanced-btn/docs/button_frontend.png
 TO DO:
@@ -11,6 +12,7 @@ TO DO:
 ## Call to Action
 Admin view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/call-to-action/docs/cta_admin.png
+
 Front End view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/call-to-action/docs/cta_frontend.png
 TO DO:
@@ -20,6 +22,7 @@ TO DO:
 ## Accordion item
 Admin view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/accordion-item/docs/accordion-item_admin.png
+
 Front End view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/accordion-item/docs/accordion-item_frontend.png
 Instructions: Don't need to use this component without **Accordion** component.
@@ -27,6 +30,7 @@ Instructions: Don't need to use this component without **Accordion** component.
 ## Accordion
 Admin view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/accordion/docs/accordion-container_admin.png
+
 Front End view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/accordion/docs/accordion-container_frontend.png
 Instructions: Wrapper for **Accordion item** component.
@@ -34,6 +38,7 @@ Instructions: Wrapper for **Accordion item** component.
 ## Card
 Admin view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/card/docs/card_admin.png
+
 Front End view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/card/docs/card_frontend.png
 Instructions: It is possible to change card styles to **Card BG** or **Card Invert** (Additional classes added in front-end view). The button arrow icon is static.
@@ -47,6 +52,7 @@ Instructions: It is possible to set background color/image and paste any other G
 ## Infobox:
 Admin view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/infobox/docs/infobox.png
+
 Front End view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/infobox/docs/infobox_frontend.png
 Instructions: SVG icon is static.
@@ -60,6 +66,7 @@ https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/in
 ## Hero (Jumbotron):
 Admin view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/jumbotron/docs/jumbotron_admin.png
+
 Front End view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/jumbotron/docs/jumbotron_frontend.png
 
@@ -72,6 +79,7 @@ https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/ic
 ## Icon grid item:
 Admin view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/icon-grid-item/docs/icon-grid-item_admin.png
+
 Front End view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/icon-grid-item/docs/icon-grid-item_frontend.png
 Instructions: This component is  **Icon grid container**
@@ -79,6 +87,7 @@ Instructions: This component is  **Icon grid container**
 ## Icon grid container:
 Admin view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/icon-grid-container/docs/icon-grid-container_admin.png
+
 Front End view:
 https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/icon-grid-container/docs/icon-grid-container_frontend.png
 Instructions: Wrapper for **Icon grid item** component
