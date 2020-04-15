@@ -23,7 +23,6 @@ Front End view:
 
 TO DO:
 * Fix layout (Front End change)
-* Add a possibility to upload a background image (Back End change)
 
 ## Accordion item
 Admin view:
