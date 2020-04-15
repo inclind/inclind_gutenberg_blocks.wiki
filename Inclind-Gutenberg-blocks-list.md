@@ -113,7 +113,7 @@ Front End view:
 
 ![](https://github.com/inclind/inclind_gutenberg_blocks/blob/master/js/src/blocks/icon-grid-item/docs/icon-grid-item_frontend.png)
 
-Instructions: This component is  **Icon grid container**
+Instructions: This component is for **Icon grid container**
 
 ## Icon grid container:
 Admin view:
